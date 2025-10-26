@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FullData</title>
+    <!-- FIREBASE -->
+
+    <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-analytics.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-storage.js"></script>
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Full Data</h1>
+      <input id="name" type="text" placeholder="Name" />
+      <input id="fname" type="text" placeholder="Father Name " />
+      <input id="acadmey" type="text" placeholder="Acadmey" />
+      <input id="age" type="number" placeholder="Age" />
+      <button onclick="getfulldata()">Submit</button>
+    </div>
+
+    <script src="./api.js"></script>
+    <script src="./getfulldata.js"></script>
+  </body>
+</html>

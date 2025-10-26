@@ -1,0 +1,29 @@
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.container{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 40px auto;
+  width: 40%;
+}
+
+.container h1{
+  text-align: center;
+}
+
+.container input{
+  padding: 15px;
+  outline: none;
+}
+.container button{
+  padding: 15px;
+  border-radius: 5px;
+  background-color: brown;
+  color: #fff;
+  border: none;
+}
